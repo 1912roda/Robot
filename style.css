@@ -1,0 +1,130 @@
+
+
+h1{
+    color:red
+}
+
+.robot {
+    position: relative;
+    width: 200px;
+    height: 300px;
+    margin: 20px auto;
+}
+
+.robotbody {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    background-color: red;
+    position: relative;
+    margin: 10px auto 0;
+}
+
+.leftleg, .rightleg {
+    width: 20px;
+    height: 80px;
+    background-color: green;
+    position: absolute;
+    top: 210px;
+}
+
+.leftleg { left: 60px; transform-origin: top center;
+    transition: transform 0.3s ease;}
+.rightleg { right: 60px;transform-origin: top center;
+    transition: transform 0.3s ease; }
+
+.robothead{
+
+    width: 100px;
+    height: 100px;
+    transition: transform 0.3s ease;
+    background-color: rgb(52, 52, 10);
+    border-radius: 50%;
+    position:  relative;
+    margin-bottom: 50px;
+    margin: 0 auto;
+}
+  .reauge{
+
+    width:10px;
+    height: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 5px;
+    background-color: red;
+    border-radius: 50px;
+   position: absolute;
+    
+}
+.liauge{
+
+    width:10px;
+    height: 10px;
+    margin-top: 20px;
+    margin-left: 60px;
+    margin-right: 5px;
+ background-color: red;
+    border-radius: 50px;
+   position: absolute;
+    
+}
+
+.righthand{
+    width: 20px;
+    height: 80px;
+    transform-origin: top center;
+    transition: transform 0.3s ease;
+    margin-top: 10px;
+    margin-right: 50px;
+    background-color: yellow;
+    position: absolute;
+    
+}
+.lefthand{
+    width: 20px;
+    height: 80px;
+    transform-origin: top center;
+    transition: transform 0.3s ease;
+    margin-top: 10px;
+    margin-left: 80px;
+    background-color: yellow;
+    position: absolute;
+   
+}
+
+
+.mouth{
+
+    width: 30px;
+    height: 10px;
+    margin-left: 20px;
+    margin-top: 70px;
+    margin-right: 50px;
+    margin-left: 35px;
+    border-radius: 5px;
+    background-color: yellow;
+    position: absolute;
+}
+
+#button{
+    margin-top: 50px;
+    background-color: aqua;
+    cursor: pointer;
+    
+    
+}
+.arm-hoch { transform: rotate(120deg); }
+.arm-hug-links { transform: rotate(-100deg); }
+.bein-hoch { transform: rotate(45deg); }
+.kopf-rechts { transform: rotate(30deg); }
+.kopf-links { transform: rotate(-30deg); }
+
+
+.controlls {
+    display: flex;
+    flex-wrap:nowrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+}
